@@ -46,6 +46,11 @@ models/
 logs/
 *.log
 
+# Financial model files (sensitive data)
+*.xlsx
+*.xls
+example_fm_*
+
 # Old credential files (if any exist)
 oai_key.txt
 api_key.txt 
